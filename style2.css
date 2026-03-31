@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #820ad1;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.welcome-box {
+    background-color: rgb(255, 255, 255);
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+}
+.welcome-box h1 {
+    color: #9900ff;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.welcome-box p {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 18px;
+}
+button {
+    background-color: #820ad1;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
